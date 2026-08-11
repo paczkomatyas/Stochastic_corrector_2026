@@ -933,6 +933,6 @@ int main(int argc, char** argv)
     return(0);
 }//main end
 
-// run optimized way: gcc SCM_exponent_based_fitness_functions.c -lm -Wall -O3 -march=native -o 2genes_split_S_25
+// run optimized way: gcc SCM_code_for_exponent_based_fitness_functions.c -lm -Wall -O3 -march=native -o 2genes_split_S_25
 // nohup ./2genes_split_S_25 &
 // nohup time ./2genes_split_S_25 &

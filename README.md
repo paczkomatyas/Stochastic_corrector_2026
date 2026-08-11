@@ -10,6 +10,7 @@ Mátyás Paczkó<sup>1,2</sup>, András Szilágyi<sup>1</sup>, Bianka Kovács<su
 Budapest, Hungary
 
 Correspondence regarding the paper: Bianka Kovács (kovacs.bianka@ecolres.hu)
+
 Correspondence regarding the code: Mátyás Paczkó (matyaspaczko@gmail.com)
 
 Note: The code available from this repository is provided without any warranty or liability.

@@ -2,14 +2,15 @@ Source code for the implementation of the model described in
 
 # Robustness of replicator coexistence and protocell composition across metabolic fitness functions under compartmentalization-induced multilevel selection
 
-Mátyás Paczkó<sup>1,2</sup>, András Szilágyi<sup>1</sup>, Bianka Kovács<sup>1*</sup>
+Mátyás Paczkó<sup>1,2</sup>, András Szilágyi<sup>1</sup>, Bianka Kovács<sup>1</sup>
 
 <sup>1</sup>HUN-REN Centre for Ecological Research, Institute of Evolution, 1121 Budapest, Hungary
 
 <sup>2</sup>Doctoral School of Biology, Institute of Biology, ELTE Eötvös Loránd University, 1117
 Budapest, Hungary
 
-<sup>*</sup>Correspondence: kovacs.bianka@ecolres.hu
+Correspondence regarding the paper: Bianka Kovács (kovacs.bianka@ecolres.hu)
+Correspondence regarding the code: Mátyás Paczkó (matyaspaczko@gmail.com)
 
 Note: The code available from this repository is provided without any warranty or liability.
 

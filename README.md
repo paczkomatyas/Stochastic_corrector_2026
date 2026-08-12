@@ -49,8 +49,7 @@ are the equilibrium average relative frequencies of compartment types obtained f
  frequencies correspond. This full enumeration of the compartment population makes it possible to extract information on all relavant outcome measures: 
  - absolute and relative replicator frequencies within the viable compartment subpopulation, 
  - the fraction of viable cells, 
- - state vectors, representing the system-level viable compartment composition distribution under the assumption of a certain fitness function. A state vector can be obtained by vectorizing compartment type
-  frequencies over all size classes. These were used for calculating pairwise similarity scores between equilibrium viable compartment composition distributions.    
+ - state vectors representing the system-level viable compartment composition distribution under the assumption of a certain fitness function. A state vector can be obtained by vectorizing compartment type frequencies over all size classes. Aligned state vectors were used for calculating pairwise similarity scores between alternative fitness functions.    
 
 <sup>*</sup>Optimizer usage is recommended to reduce execution time, because large compartment population size (*N*) and replication event number (*MAX_REPLICATIONS*) -- as termination condition -- result in considerably increased execution times.
 

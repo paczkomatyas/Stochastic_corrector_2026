@@ -2,7 +2,7 @@
  * This code implements multiple alternative compartment-level fitness functions in the stochastic corrector model (SCM). 
  * Under the assumption of the chosen fitness function option, the code follows the dynamics of each replicator type as well as the compartment composition distribution over the whole compartment population 
  * by full enumeration of all combinatorially possible distinct compartment types with regard to replicator type counts.
- * Written by Mátyás Paczkó, 2025-2026
+ * Written by Mátyás Paczkó, 2026
  * version 2.2 updated by the following optimizations:
  *  - Compartment choice is now based on a Fenwick tree → O(log N) per step (no full-population scan), which is a huge boost considering the N = 10^6 population size
  *  - Global compartment fitness sums and alive counts are maintained incrementally → O(1) per cell update

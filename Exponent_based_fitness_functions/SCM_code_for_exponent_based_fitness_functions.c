@@ -12,7 +12,7 @@
  *  - Within-simulation SD statistics with their corresponding squared variable bookkeeping are completely removed -> if SDs are needed for statistics, they will be calculated between simulations
  */
 
-// This version implements the exponent (gamma)-based fitness function-family considered in the corresponding paper. 
+// This version implements the exponent (gamma)-based, tunable fitness function-family considered in the corresponding paper. 
 
 #include <stdlib.h>
 #include <stdio.h>

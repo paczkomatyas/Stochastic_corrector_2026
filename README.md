@@ -17,7 +17,7 @@ Note: The code available from this repository is provided without any warranty o
 
 ## Overview
 
-Individual-based implementation of the stochastic corrector model for investigating how alternative protocell-level fitness functions affect replicator coexistence and equilibrium compartment composition
+Agent-based implementation of the stochastic corrector model for investigating how alternative protocell-level fitness functions affect replicator coexistence and equilibrium compartment composition
  distributions.
 
 ## Prerequisites

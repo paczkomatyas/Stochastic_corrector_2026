@@ -11,9 +11,7 @@ Budapest, Hungary
 
 <sup>3</sup>Institute of Parasitology, Biology Centre of the Czech Academy of Sciences, 370 05 České Budějovice, Czech Republic
 
-Correspondence regarding the paper: Bianka Kovács (kovacs.bianka@ecolres.hu)
-
-Correspondence regarding the code: Mátyás Paczkó (matyaspaczko@gmail.com)
+Corresponding author: Mátyás Paczkó (matyaspaczko@gmail.com)
 
 Note: The code available from this repository is provided without any warranty or liability.
 

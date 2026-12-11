@@ -1,6 +1,6 @@
 Source code for the implementation of the model described in
 
-# Robustness of replicator coexistence and protocell composition across metabolic fitness functions under compartmentalization-induced multilevel selection
+# Group selection in prebiotic evolution: rethinking the role of fitness
 
 Mátyás Paczkó<sup>1,2</sup>, Dániel Vörös<sup>3</sup>, András Szilágyi<sup>1</sup>, Bianka Kovács<sup>1</sup>
 

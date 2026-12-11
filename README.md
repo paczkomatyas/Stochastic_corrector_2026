@@ -2,14 +2,15 @@ Source code for the implementation of the model described in
 
 # Group selection in prebiotic evolution: rethinking the role of fitness
 
-Mátyás Paczkó<sup>1,2</sup>, Dániel Vörös<sup>3</sup>, András Szilágyi<sup>1</sup>, Bianka Kovács<sup>1</sup>
+Mátyás Paczkó<sup>1,2</sup>, Dániel Vörös<sup>3</sup>, András Szilágyi<sup>1,4</sup>, Bianka Kovács<sup>1,4</sup>
 
-<sup>1</sup>HUN-REN Centre for Ecological Research, Institute of Evolution, 1121 Budapest, Hungary
+<sup>1</sup>Institute of Evolution, HUN-REN Centre for Ecological Research, Konkoly-Thege M. út 29-33, H-1121 Budapest, Hungary
 
-<sup>2</sup>Doctoral School of Biology, Institute of Biology, ELTE Eötvös Loránd University, 1117
-Budapest, Hungary
+<sup>2</sup>Doctoral School of Biology, Institute of Biology, ELTE Eötvös Loránd University, Pázmány P. sétány 1/C, H-1117 Budapest, Hungary
 
-<sup>3</sup>Institute of Parasitology, Biology Centre of the Czech Academy of Sciences, 370 05 České Budějovice, Czech Republic
+<sup>3</sup>Institute of Parasitology, Biology Centre of the Czech Academy of Sciences, Branišovská 31, 370 05 České Budějovice, Czech Republic
+
+<sup>4</sup>Center for Conceptual Foundations of Science, Parmenides Foundation, Hindenburgstr. 15, Pöcking, 82343, Germany
 
 Corresponding author: Mátyás Paczkó (matyaspaczko@gmail.com)
 

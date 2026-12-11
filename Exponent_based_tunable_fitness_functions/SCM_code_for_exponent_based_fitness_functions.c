@@ -1,4 +1,4 @@
-/* SCM simulation code for "Robustness of replicator coexistence and protocell composition across metabolic fitness functions under compartmentalization-induced multilevel selection"
+/* SCM simulation code for "Group selection in prebiotic evolution: rethinking the role of fitness"
  * This code implements multiple alternative compartment-level fitness functions in the stochastic corrector model (SCM). 
  * Under the assumption of the chosen fitness function option, the code follows the dynamics of each replicator type as well as the compartment composition distribution over the whole compartment population 
  * by full enumeration of all combinatorially possible distinct compartment types with regard to replicator type counts.

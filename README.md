@@ -6,7 +6,7 @@ Mátyás Paczkó<sup>1,2</sup>, Dániel Vörös<sup>3</sup>, András Szilágyi<s
 
 <sup>1</sup>Institute of Evolution, HUN-REN Centre for Ecological Research, Konkoly-Thege M. út 29-33, H-1121 Budapest, Hungary
 
-<sup>2</sup>Doctoral School of Biology, Institute of Biology, ELTE Eötvös Loránd University, Pázmány P. sétány 1/C, H-1117 Budapest, Hungary
+<sup>2</sup>Doctoral School of Biology, Institute of Biology, Eötvös Loránd University, Pázmány P. sétány 1/C, H-1117 Budapest, Hungary
 
 <sup>3</sup>Institute of Parasitology, Biology Centre of the Czech Academy of Sciences, Branišovská 31, 370 05 České Budějovice, Czech Republic
 
